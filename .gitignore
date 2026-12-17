@@ -1,0 +1,15 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+
+# Build & Arduino artifacts
+*.bin
+*.elf
+*.map
+build/
+
+# Local submission / document files
+*.docx
